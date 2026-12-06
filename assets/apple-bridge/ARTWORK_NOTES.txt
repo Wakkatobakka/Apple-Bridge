@@ -25,7 +25,7 @@ chaos-rings
 https://archive.org/download/ios_3_ipa/ChaosRings_v1.1.0_os30.ipa
 Archive entry: iTunesArtwork
 
-The gameplay preview panels are full-frame captures at five seconds from
+The Devil May Cry 4 and Chaos Rings preview panels are full-frame captures at five seconds from
 the owner's recordings already linked in the public README. Their aspect
 ratios and the complete recorded frame are preserved.
 
@@ -34,6 +34,15 @@ https://github.com/user-attachments/assets/285ee3f9-f6b7-4947-931e-98cba3ddfafb
 
 Chaos Rings
 https://github.com/user-attachments/assets/a8e735a8-61d7-4df0-af07-a3f99a1dfa7e
+
+Metal Gear Solid Touch
+https://github.com/user-attachments/assets/12b64fb4-d914-40c1-b70b-0a1d52c04693
+Still from 00:15 in Wakkatobakka's Mission 1 recording. The still is turned
+to the mission's landscape viewing orientation and cropped to the game
+viewport. The README links to the complete, unedited recording.
+
+The Find your game button reuses the existing Browse Games button artwork
+with a new label.
 
 Original games, artwork and trademarks retain their respective ownership.
 Archive preservation credits and source pages remain in GAME_GUIDE.md.

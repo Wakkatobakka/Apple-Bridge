@@ -2,16 +2,22 @@
 
 <p align="center">
   <a href="https://github.com/Wakkatobakka/Apple-Bridge/releases"><img src="./assets/apple-bridge/download.png" width="49%" alt="Download Apple Bridge public releases"></a>
-  <a href="https://wakkatobakka.github.io/"><img src="./assets/apple-bridge/explore-games-and-archives.png" width="49%" alt="Explore games &amp; archives on the Wakkatobakka website"></a>
+  <a href="./GAME_GUIDE.md#choose-a-game"><img src="./assets/apple-bridge/find-your-game.png" width="49%" alt="Find your game and its matching original IPA"></a>
 </p>
 
-<p align="center"><a href="./GAME_GUIDE.md">Game guide &amp; original IPAs</a> · <a href="#see-it-running">See it running</a> · <a href="#the-games">The games</a> · <a href="#request-a-game">Request a game</a> · <a href="#testing-and-rough-edges">Help</a> · <a href="#why-im-making-this">About</a></p>
+<a name="a-different-corner-of-mobile-gaming"></a>
 
-<p align="center"><strong>Android 11+ / ARM64 · Bring your original game files</strong></p>
+**Apple Bridge plays 32 early iPhone and iPad games on Android.** Bring the matching original game file (`.ipa`) and an ARM64 device running Android 11 or newer. The games keep their original touch and tilt controls. You can also map a Bluetooth controller, with presets for selected games.
 
-**Apple Bridge runs 32 iPhone games on Android.** The latest batch includes Call of Duty: Zombies, DOOM II RPG, and Phoenix Wright: Ace Attorney. The games keep their original screens and touch or tilt controls. Bluetooth mapping is available, with presets for selected games.
+## See it running
 
-<a name="a-different-corner-of-mobile-gaming"></a>These games have their own ideas about what playing on a phone can feel like: an RPG you could carry in your pocket, a Doom shooter aimed by tilting the phone, a Castlevania built around falling-block battles.
+**Metal Gear Solid Touch** · Drag to aim and tap to fire. Lift your fingers and Snake ducks back into cover. Pinch with two fingers to use the scope.
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/12b64fb4-d914-40c1-b70b-0a1d52c04693"><img src="./assets/apple-bridge/metal-gear-solid-touch.jpg" width="720" alt="Watch Metal Gear Solid Touch gameplay. Snake aims over the sandbags in Mission 1."></a>
+</p>
+
+[Watch the 46-second recording](https://github.com/user-attachments/assets/12b64fb4-d914-40c1-b70b-0a1d52c04693) · [Metal Gear Solid Touch controls and orientation](./GAME_GUIDE.md#metal-gear-solid-touch)
 
 <a name="download-and-play"></a>
 
@@ -21,35 +27,36 @@
   <img src="./assets/apple-bridge/quick-start.png" alt="Three steps: install Apple Bridge, bring your matching original IPA, then load it and play.">
 </p>
 
-- **Install** the public APK from the [Releases](https://github.com/Wakkatobakka/Apple-Bridge/releases) page. Android may ask you to allow installs from your browser or file manager. The compatibility bridges are included, so there is nothing else to download or patch.
-- **Match the edition.** Pick a game in the [guide](GAME_GUIDE.md), download its listed original IPA, and keep the file intact. N.O.V.A. HD uses the listed iPad edition.
-- **Import once.** Open Apple Bridge, tap **Load Game**, and select the IPA. After that the game lives in your library.
-- **Split archive parts?** Extract them into one complete `.ipa` before importing.
-- **Updating?** Install the new APK over your existing one to keep your library and saves.
+1. Install the [Apple Bridge APK](https://github.com/Wakkatobakka/Apple-Bridge/releases). The download includes the compatibility bridges.
+2. [Find your game](./GAME_GUIDE.md#choose-a-game) and match the original IPA to the edition listed there. N.O.V.A. HD uses the iPad edition.
+3. Open Apple Bridge, tap **Load Game**, and select the IPA. Next time, launch it from your library.
 
-## See it running
+<details>
+<summary>Installing for the first time, importing a split archive, or updating?</summary>
+
+- If Android asks, allow installs from the browser or file manager you used to open the APK.
+- If your download came in parts, extract them into one complete `.ipa` before importing.
+- To keep your library and saves, install the new public APK over your existing public version.
+
+</details>
+
+## More gameplay
 
 <p align="center">
   <a href="https://github.com/user-attachments/assets/285ee3f9-f6b7-4947-931e-98cba3ddfafb"><img src="./assets/apple-bridge/dmc4-gameplay.png" width="49%" alt="Watch Devil May Cry 4: Refrain recorded in Apple Bridge"></a>
   <a href="https://github.com/user-attachments/assets/a8e735a8-61d7-4df0-af07-a3f99a1dfa7e"><img src="./assets/apple-bridge/chaos-rings-gameplay.png" width="49%" alt="Watch Chaos Rings recorded in Apple Bridge"></a>
 </p>
 
-Recorded in Apple Bridge. Tap a preview to open its gameplay clip.
+Tap a preview to watch *Devil May Cry 4: Refrain* or *Chaos Rings* running in Apple Bridge.
 
 <details>
-<summary>More gameplay: Spider-Man, Zenonia, Silent Hill, Metal Gear, and more</summary>
+<summary>Watch Spider-Man, Zenonia, Silent Hill, Doom Resurrection, or Zombie Infection</summary>
 
-| Spider-Man: Total Mayhem | Zenonia |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/9090fe6d-ad4c-4385-b693-a400a9dbb473 | https://github.com/user-attachments/assets/e4166d30-62cd-4960-aecc-e5752d6f936e |
-
-| Silent Hill: The Escape | Metal Gear Solid Touch |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/745ced6f-6950-4e1d-971d-02b7be1f1e3a | https://github.com/user-attachments/assets/12b64fb4-d914-40c1-b70b-0a1d52c04693 |
-
-| Doom Resurrection | Zombie Infection |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/e724c0b3-b3f7-439d-b232-4782e8a03a77 | https://github.com/user-attachments/assets/65a757fe-de25-46f8-ae0d-cce56e34ad3e |
+- [Spider-Man: Total Mayhem](https://github.com/user-attachments/assets/9090fe6d-ad4c-4385-b693-a400a9dbb473)
+- [Zenonia](https://github.com/user-attachments/assets/e4166d30-62cd-4960-aecc-e5752d6f936e)
+- [Silent Hill: The Escape](https://github.com/user-attachments/assets/745ced6f-6950-4e1d-971d-02b7be1f1e3a)
+- [Doom Resurrection](https://github.com/user-attachments/assets/e724c0b3-b3f7-439d-b232-4782e8a03a77)
+- [Zombie Infection](https://github.com/user-attachments/assets/65a757fe-de25-46f8-ae0d-cce56e34ad3e)
 
 </details>
 
@@ -123,13 +130,15 @@ I'm [Wakkatobakka](https://github.com/Wakkatobakka). This is a one-person hobby,
 
 I like finding the odd corners of gaming history and getting them playable again. These iPhone games turned out to be a lot of fun. Apple Bridge gives them a shared home, and gives more people a way to try them.
 
-Specifically, though, this one came from me getting a stick up my ass about Bioware getting the axe. I love their games, so this is my attempt at something, I guess.
+I got a stick up my ass about what was happening to BioWare. I love their games, and *Mass Effect Galaxy* was one I wanted back. I can tilt my Android phone and watch Jacob Taylor move again. That still gets me.
+
+[More games and preservation projects from my workshop](https://wakkatobakka.github.io/)
 
 ## Originals, preservation, and credits
 
 Players supply the original game files. The [game guide](GAME_GUIDE.md) records the supported editions, recognizable filenames, direct IPA links, and source pages, with optional fingerprints for file verification.
 
-The compatibility bridges build on [touchHLE](https://touchhle.org/) and its contributors' work. Apple Bridge uses modified touchHLE-based builds; runtime and dependency credits remain with their respective contributors. Component license texts and notices are retained with the bundled bridges.
+The compatibility bridges build on [touchHLE](https://touchhle.org/) and its contributors' work. Apple Bridge uses modified touchHLE-based builds. Runtime and dependency credits remain with their respective contributors. Component license texts and notices are retained with the bundled bridges.
 
 Original games, artwork, music, and trademarks belong to their respective owners. Credit for preserving and sharing the archived originals belongs to the archive uploaders and preservation contributors. Their source pages are linked from the guide.
 
