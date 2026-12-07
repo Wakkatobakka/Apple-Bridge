@@ -62,11 +62,14 @@ Tap a preview to watch *Devil May Cry 4: Refrain* or *Chaos Rings* running in Ap
 
 ## The games
 
-<p align="center">
-  <a href="./assets/apple-bridge/library-screenshot.jpg"><img src="./assets/apple-bridge/library-screenshot.jpg" width="380" alt="Apple Bridge’s Android game library in grid view."></a>
-</p>
+Here’s my Apple Bridge library in grid view. The counter shows the games I’ve imported on this phone. The [game guide](GAME_GUIDE.md) lists all supported editions, original filenames, and playing notes.
 
-Search your library or switch between list and grid. The [game guide](GAME_GUIDE.md) has the supported editions, original filenames, and playing notes.
+<a href="./assets/apple-bridge/library-public-0.0.10.webp">
+  <picture>
+    <source media="(min-width: 720px)" srcset="./assets/apple-bridge/library-desktop.webp">
+    <img src="./assets/apple-bridge/library-public-0.0.10.webp" alt="Apple Bridge on Android with Load Game, search, and a game grid including Metal Gear Solid Touch and Samurai II: Vengeance. Open the full phone screenshot.">
+  </picture>
+</a>
 
 <details>
 <summary>Full game list</summary>
