@@ -9,7 +9,7 @@ Pick a game to find its supported original iPhone or iPad edition, filename, and
 ## Get started
 
 1. **Install the [current Apple Bridge APK](https://github.com/Wakkatobakka/Apple-Bridge/releases).** Use an Android 11+ device with ARM64 support. Install the public update over your existing public AB installation to keep its library and saves.
-2. **Download the matching original.** Choose **Download original IPA** in the game's entry below. Keep the `.ipa` intact and match the listed edition.
+2. **Download the matching original.** Choose **Download original IPA** or **Internet Archive mirror** in the game’s entry below. Keep the `.ipa` intact and match the listed edition.
 3. **Open AB and tap Load Game.** Select the downloaded IPA and let the import finish.
 4. **Tap the game's tile to play.** Import the original once; launch it from your collection afterward.
 
@@ -23,38 +23,38 @@ The table lists the matching originals and bridge versions for 32 iPhone and iPa
 
 | Game | Original edition | Bridge | Original IPA |
 | --- | --- | --- | --- |
-| [Assassin’s Creed: Altaïr’s Chronicles](#assassins-creed-altairs-chronicles) | Altaïr’s Chronicles 1.3.3 (iPhone) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Assassin%27s.Creed.Altai%CC%88r%27s.Chronicles%20v1.3.3.ipa) |
-| [Call of Duty: Zombies](#call-of-duty-zombies) | 1.3.0 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Call%20of%20Duty%20Zombies%201.3.0.ipa) |
-| [Castlevania Puzzle: Encore of the Night](#castlevania-puzzle-encore-of-the-night) | v1.0.10 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0.ipa) |
-| [Chaos Rings](#chaos-rings) | v1.1.0 / iOS 3.0 | 0.0.3 | [Download](https://archive.org/download/ios_3_ipa/ChaosRings_v1.1.0_os30.ipa) |
-| [Dead Space](#dead-space) | 1.0.3 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/ios_3_ipa/Dead_Space_v1.0.3_os30.ipa) |
-| [Devil May Cry 4: Refrain](#devil-may-cry-4-refrain) | 1.05.01 / iOS 4.1 | 0.0.4 | [Download](https://archive.org/download/Devil_May_Cry_4_refrain_1.05.01_ios_4.1/Devil_May_Cry_4_refrain_1.05.01_ios_4.1.ipa) |
-| [DOOM II RPG](#doom-ii-rpg) | iPhone edition | 0.0.1 | [Download](https://archive.org/download/Doom2RPG/Doom%202%20RPG.ipa) |
-| [Doom Resurrection](#doom-resurrection) | v1.0.1 / iOS 2.2.1 | 0.0.3 | [Download](https://archive.org/download/ios_2_ipa/Resurrection_v1.0.1_os221.ipa) |
-| [Doraemon Gadget Rush](#doraemon-gadget-rush) | 1.0.1 | 0.0.10 | [Download](https://archive.org/download/ios-ipa-collection/Doraemon%20Gadget%20Rush%201.0.1.ipa) |
-| [Dungeon Hunter II](#dungeon-hunter-ii) | 1.0.0 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Dungeon%20Hunter%202%201.0.0.ipa) |
-| [Flappy Bird](#flappy-bird) | v1.2 / iOS 6.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/FlappyBird%201.2.ipa) |
-| [GAROU: Mark of the Wolves](#garou-mark-of-the-wolves) | v1.0 / iOS 7.0 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/GAROU%20MARK%20OF%20THE%20WOLVES%201.0.ipa) |
-| [GTA Vice City](#gta-vice-city) | 1.3 / iOS 4.3 | 0.0.4 | [Download](https://archive.org/download/ios-ipa-collection/Grand%20Theft%20Auto%20Vice%20City%201.3.ipa) |
-| [Infinity Blade II](#infinity-blade-ii) | 9059.4 / iOS 3.2 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Infinity%20Blade%20II%209059.4.ipa) |
-| [Mass Effect Galaxy](#mass-effect-galaxy) | v1.1 / iOS 2.2.1 · English text | 0.0.16 | [Download](https://archive.org/download/Mass_Effect_Galaxy_1.1_ios_2.2.1/Mass_Effect_Galaxy_1.1_ios_2.2.1.ipa) |
-| [Mass Effect Infiltrator](#mass-effect-infiltrator) | 1.0.1 / iOS 3.0 | 0.0.6 | [Download](https://archive.org/download/ios_3_ipa/ME_Infiltrator_v1.0.1_os30.ipa) |
-| [Metal Gear Solid Touch](#metal-gear-solid-touch) | v1.0.0 / iOS 2.0 | 0.0.4 | [Download](https://archive.org/download/1-metal-gean-solid-touch/Metal%20Gear%20Solid%20Touch%20%28US%29%20%28V1.0.0%29%20%28iOS2.0%29.ipa) |
-| [Mirror’s Edge](#mirrors-edge) | 1.4.72 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Mirror%27s%20Edge%201.4.72.ipa) |
-| [Monster Hunter: Dynamic Hunting](#monster-hunter-dynamic-hunting) | 1.03.00 / iOS 4.1 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/MONSTER%20HUNTER%20Dynamic%20Hunting%201.03.ipa) |
-| [N.O.V.A. HD](#nova-hd) | N.O.V.A. HD 1.0.7 (iPad / iOS 3.2) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/N.O.V.A.%20-%20Near%20Orbit%20Vanguard%20Alliance%20HD%201.0.7.ipa) |
-| [Phoenix Wright: Ace Attorney](#phoenix-wright-ace-attorney) | 1.0 | 0.0.2 | [Download](https://archive.org/download/ios-ipa-collection/Phoenix%20Wright%20Ace%20Attorney%20iphone%201.0.ipa) |
-| [Predators](#predators) | 1.0 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Predators%201.0.ipa) |
-| [Prey Invasion](#prey-invasion) | Prey Invasion 1.0 (iPhone OS 2.1) | 0.0.3 | [Download](https://archive.org/download/Prey_Invasion_1.0_ios_2.1/Prey_Invasion_1.0_ios_2.1.ipa) |
-| [Rage HD](#rage-hd) | 1.21 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Rage%20HD%201.21.ipa) |
-| [Samurai II: Vengeance](#samurai-ii-vengeance) | Samurai II 1.0.1 (iOS 3.2) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Samurai2%201.0.1.ipa) |
-| [Silent Hill: The Escape](#silent-hill-the-escape) | iOS 1.0.0 / iPhone OS 2.0 | 0.0.7 | [Download](https://archive.org/download/SilentHillTheEscape/SilentHillTheEscape.ipa) |
-| [Space Miner: Space Ore Bust](#space-miner-space-ore-bust) | 1.2.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Space%20Miner%20Space%20Ore%20Bust%201.2.0.ipa) |
-| [Spider-Man: Total Mayhem](#spider-man-total-mayhem) | 1.0.0 / iOS 3.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Spider-Man%20Total%20Mayhem%201.0.0.ipa) |
-| [Street Fighter IV](#street-fighter-iv) | 1.00.06 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/STREET%20FIGHTER%20IV%201.00.06.ipa) |
-| [Tap Tap Revenge 2](#tap-tap-revenge-2) | 2.1.1 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Tap%20Tap%20Revenge%202%202.1.1.ipa) |
-| [Zenonia](#zenonia) | 1.7 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/ios_3_ipa/Zenonia_v1.7_os30.ipa) |
-| [Zombie Infection](#zombie-infection) | v1.0.0 / iOS 2.2.1 | 0.0.2 | [Download](https://archive.org/download/Zombie_Infection_1.0.0_ios_2.2.1/Zombie_Infection_1.0.0_ios_2.2.1.ipa) |
+| [Assassin’s Creed: Altaïr’s Chronicles](#assassins-creed-altairs-chronicles) | Altaïr’s Chronicles 1.3.3 (iPhone) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Assassin%27s.Creed.Altai%CC%88r%27s.Chronicles%20v1.3.3.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Assassin%27s.Creed.Altai%CC%88r%27s.Chronicles%20v1.3.3.ipa) |
+| [Call of Duty: Zombies](#call-of-duty-zombies) | 1.3.0 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Call%20of%20Duty%20Zombies%201.3.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Call%20of%20Duty%20Zombies%201.3.0.ipa) |
+| [Castlevania Puzzle: Encore of the Night](#castlevania-puzzle-encore-of-the-night) | v1.0.10 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0.ipa) |
+| [Chaos Rings](#chaos-rings) | v1.1.0 / iOS 3.0 | 0.0.3 | [Download](https://archive.org/download/ios_3_ipa/ChaosRings_v1.1.0_os30.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ChaosRings_v1.1.0_os30.ipa) |
+| [Dead Space](#dead-space) | 1.0.3 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/ios_3_ipa/Dead_Space_v1.0.3_os30.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dead_Space_v1.0.3_os30.ipa) |
+| [Devil May Cry 4: Refrain](#devil-may-cry-4-refrain) | 1.05.01 / iOS 4.1 | 0.0.4 | [Download](https://archive.org/download/Devil_May_Cry_4_refrain_1.05.01_ios_4.1/Devil_May_Cry_4_refrain_1.05.01_ios_4.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil_May_Cry_4_refrain_1.05.01_ios_4.1.ipa) |
+| [DOOM II RPG](#doom-ii-rpg) | iPhone edition | 0.0.1 | [Download](https://archive.org/download/Doom2RPG/Doom%202%20RPG.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Doom%202%20RPG.ipa) |
+| [Doom Resurrection](#doom-resurrection) | v1.0.1 / iOS 2.2.1 | 0.0.3 | [Download](https://archive.org/download/ios_2_ipa/Resurrection_v1.0.1_os221.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Resurrection_v1.0.1_os221.ipa) |
+| [Doraemon Gadget Rush](#doraemon-gadget-rush) | 1.0.1 | 0.0.10 | [Download](https://archive.org/download/ios-ipa-collection/Doraemon%20Gadget%20Rush%201.0.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Doraemon%20Gadget%20Rush%201.0.1.ipa) |
+| [Dungeon Hunter II](#dungeon-hunter-ii) | 1.0.0 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Dungeon%20Hunter%202%201.0.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dungeon%20Hunter%202%201.0.0.ipa) |
+| [Flappy Bird](#flappy-bird) | v1.2 / iOS 6.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/FlappyBird%201.2.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/FlappyBird%201.2.ipa) |
+| [GAROU: Mark of the Wolves](#garou-mark-of-the-wolves) | v1.0 / iOS 7.0 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/GAROU%20MARK%20OF%20THE%20WOLVES%201.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/GAROU%20MARK%20OF%20THE%20WOLVES%201.0.ipa) |
+| [GTA Vice City](#gta-vice-city) | 1.3 / iOS 4.3 | 0.0.4 | [Download](https://archive.org/download/ios-ipa-collection/Grand%20Theft%20Auto%20Vice%20City%201.3.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Grand%20Theft%20Auto%20Vice%20City%201.3.ipa) |
+| [Infinity Blade II](#infinity-blade-ii) | 9059.4 / iOS 3.2 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Infinity%20Blade%20II%209059.4.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Infinity%20Blade%20II%209059.4.ipa) |
+| [Mass Effect Galaxy](#mass-effect-galaxy) | v1.1 / iOS 2.2.1 · English text | 0.0.16 | [Download](https://archive.org/download/Mass_Effect_Galaxy_1.1_ios_2.2.1/Mass_Effect_Galaxy_1.1_ios_2.2.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mass_Effect_Galaxy_1.1_ios_2.2.1.ipa) |
+| [Mass Effect Infiltrator](#mass-effect-infiltrator) | 1.0.1 / iOS 3.0 | 0.0.6 | [Download](https://archive.org/download/ios_3_ipa/ME_Infiltrator_v1.0.1_os30.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ME_Infiltrator_v1.0.1_os30.ipa) |
+| [Metal Gear Solid Touch](#metal-gear-solid-touch) | v1.0.0 / iOS 2.0 | 0.0.4 | [Download](https://archive.org/download/1-metal-gean-solid-touch/Metal%20Gear%20Solid%20Touch%20%28US%29%20%28V1.0.0%29%20%28iOS2.0%29.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Metal%20Gear%20Solid%20Touch%20%28US%29%20%28V1.0.0%29%20%28iOS2.0%29.ipa) |
+| [Mirror’s Edge](#mirrors-edge) | 1.4.72 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Mirror%27s%20Edge%201.4.72.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mirror%27s%20Edge%201.4.72.ipa) |
+| [Monster Hunter: Dynamic Hunting](#monster-hunter-dynamic-hunting) | 1.03.00 / iOS 4.1 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/MONSTER%20HUNTER%20Dynamic%20Hunting%201.03.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/MONSTER%20HUNTER%20Dynamic%20Hunting%201.03.ipa) |
+| [N.O.V.A. HD](#nova-hd) | N.O.V.A. HD 1.0.7 (iPad / iOS 3.2) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/N.O.V.A.%20-%20Near%20Orbit%20Vanguard%20Alliance%20HD%201.0.7.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/N.O.V.A.%20-%20Near%20Orbit%20Vanguard%20Alliance%20HD%201.0.7.ipa) |
+| [Phoenix Wright: Ace Attorney](#phoenix-wright-ace-attorney) | 1.0 | 0.0.2 | [Download](https://archive.org/download/ios-ipa-collection/Phoenix%20Wright%20Ace%20Attorney%20iphone%201.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Phoenix%20Wright%20Ace%20Attorney%20iphone%201.0.ipa) |
+| [Predators](#predators) | 1.0 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/Predators%201.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Predators%201.0.ipa) |
+| [Prey Invasion](#prey-invasion) | Prey Invasion 1.0 (iPhone OS 2.1) | 0.0.3 | [Download](https://archive.org/download/Prey_Invasion_1.0_ios_2.1/Prey_Invasion_1.0_ios_2.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Prey_Invasion_1.0_ios_2.1.ipa) |
+| [Rage HD](#rage-hd) | 1.21 | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Rage%20HD%201.21.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Rage%20HD%201.21.ipa) |
+| [Samurai II: Vengeance](#samurai-ii-vengeance) | Samurai II 1.0.1 (iOS 3.2) | 0.0.1 | [Download](https://archive.org/download/ios-ipa-collection/Samurai2%201.0.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Samurai2%201.0.1.ipa) |
+| [Silent Hill: The Escape](#silent-hill-the-escape) | iOS 1.0.0 / iPhone OS 2.0 | 0.0.7 | [Download](https://archive.org/download/SilentHillTheEscape/SilentHillTheEscape.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/SilentHillTheEscape.ipa) |
+| [Space Miner: Space Ore Bust](#space-miner-space-ore-bust) | 1.2.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Space%20Miner%20Space%20Ore%20Bust%201.2.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Space%20Miner%20Space%20Ore%20Bust%201.2.0.ipa) |
+| [Spider-Man: Total Mayhem](#spider-man-total-mayhem) | 1.0.0 / iOS 3.0 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Spider-Man%20Total%20Mayhem%201.0.0.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Spider-Man%20Total%20Mayhem%201.0.0.ipa) |
+| [Street Fighter IV](#street-fighter-iv) | 1.00.06 | 0.0.3 | [Download](https://archive.org/download/ios-ipa-collection/STREET%20FIGHTER%20IV%201.00.06.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/STREET%20FIGHTER%20IV%201.00.06.ipa) |
+| [Tap Tap Revenge 2](#tap-tap-revenge-2) | 2.1.1 | 0.0.5 | [Download](https://archive.org/download/ios-ipa-collection/Tap%20Tap%20Revenge%202%202.1.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Tap%20Tap%20Revenge%202%202.1.1.ipa) |
+| [Zenonia](#zenonia) | 1.7 / iOS 3.0 | 0.0.2 | [Download](https://archive.org/download/ios_3_ipa/Zenonia_v1.7_os30.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Zenonia_v1.7_os30.ipa) |
+| [Zombie Infection](#zombie-infection) | v1.0.0 / iOS 2.2.1 | 0.0.2 | [Download](https://archive.org/download/Zombie_Infection_1.0.0_ios_2.2.1/Zombie_Infection_1.0.0_ios_2.2.1.ipa)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Zombie_Infection_1.0.0_ios_2.2.1.ipa) |
 
 GTA Vice City and Infinity Blade II each have an IPA close to 1 GB. Rage HD and Dungeon Hunter II also have large IPAs. Leave room for the download and the installed game, and let the import finish.
 
@@ -69,6 +69,8 @@ GTA Vice City and Infinity Blade II each have an IPA close to 1 GB. Rage HD and 
 Altaïr’s touchscreen action adventure.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Assassin%27s.Creed.Altai%CC%88r%27s.Chronicles%20v1.3.3.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Assassin%27s.Creed.Altai%CC%88r%27s.Chronicles%20v1.3.3.ipa)
 
 **Bridge:** 0.0.1
 
@@ -86,6 +88,8 @@ Altaïr’s touchscreen action adventure.
 ## Call of Duty: Zombies
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Call%20of%20Duty%20Zombies%201.3.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Call%20of%20Duty%20Zombies%201.3.0.ipa)
 
 **Bridge:** 0.0.1
 
@@ -108,6 +112,8 @@ The original iPhone Zombies game.
 Explore Dracula's castle through falling-block battles. This is Castlevania with a very different rhythm: building chains, clearing blocks, and working through puzzle encounters.
 
 **[Download original IPA](https://archive.org/download/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0.ipa) · [View source page](https://archive.org/details/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Castlevania_Puzzle__Encore_of_the_Night_1.0.10_ios_3.0.ipa)
 
 **Bridge:** 0.0.2
 
@@ -132,6 +138,8 @@ An early iPhone RPG with exploration and turn-based battles. A good pick when yo
 
 **[Download original IPA](https://archive.org/download/ios_3_ipa/ChaosRings_v1.1.0_os30.ipa) · [View source page](https://archive.org/details/ios_3_ipa)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/ChaosRings_v1.1.0_os30.ipa)
+
 **Bridge:** 0.0.3
 
 **Supported original:** v1.1.0 · 286.45 MB  
@@ -154,6 +162,8 @@ An early iPhone RPG with exploration and turn-based battles. A good pick when yo
 Dead Space built for a phone: third-person exploration, close encounters, and the original touchscreen combat. Headphones suit this one.
 
 **[Download original IPA](https://archive.org/download/ios_3_ipa/Dead_Space_v1.0.3_os30.ipa) · [View source page](https://archive.org/details/ios_3_ipa)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dead_Space_v1.0.3_os30.ipa)
 
 **Bridge:** 0.0.2
 
@@ -178,6 +188,8 @@ Swords, guns, jumping, and demon hunting in a touchscreen Devil May Cry. The ori
 
 **[Download original IPA](https://archive.org/download/Devil_May_Cry_4_refrain_1.05.01_ios_4.1/Devil_May_Cry_4_refrain_1.05.01_ios_4.1.ipa) · [View source page](https://archive.org/details/Devil_May_Cry_4_refrain_1.05.01_ios_4.1)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil_May_Cry_4_refrain_1.05.01_ios_4.1.ipa)
+
 **Bridge:** 0.0.4
 
 **Supported original:** v1.05.01 · 160.78 MB  
@@ -196,6 +208,8 @@ Swords, guns, jumping, and demon hunting in a touchscreen Devil May Cry. The ori
 ## DOOM II RPG
 
 **[Download original IPA](https://archive.org/download/Doom2RPG/Doom%202%20RPG.ipa) · [View source page](https://archive.org/details/Doom2RPG)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Doom%202%20RPG.ipa)
 
 **Bridge:** 0.0.1
 
@@ -219,6 +233,8 @@ A Doom rail shooter built around tilt aiming and touchscreen actions. The game h
 
 **[Download original IPA](https://archive.org/download/ios_2_ipa/Resurrection_v1.0.1_os221.ipa) · [View source page](https://archive.org/details/ios_2_ipa)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Resurrection_v1.0.1_os221.ipa)
+
 **Bridge:** 0.0.3
 
 **Supported original:** v1.0.1 · 81.44 MB  
@@ -238,6 +254,8 @@ A Doom rail shooter built around tilt aiming and touchscreen actions. The game h
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Doraemon%20Gadget%20Rush%201.0.1.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Doraemon%20Gadget%20Rush%201.0.1.ipa)
+
 **Bridge:** 0.0.10
 
 **Original edition:** 1.0.1
@@ -255,6 +273,8 @@ A Doraemon puzzle game.
 ## Dungeon Hunter II
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Dungeon%20Hunter%202%201.0.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dungeon%20Hunter%202%201.0.0.ipa)
 
 **Bridge:** Apple Bridge v0.0.3 · Omni Player v0.6.1 uses bridge v0.0.2
 
@@ -277,6 +297,8 @@ The original iPhone action RPG.
 Tap-to-flap obstacle runs.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/FlappyBird%201.2.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/FlappyBird%201.2.ipa)
 
 **Bridge:** 0.0.5
 
@@ -301,6 +323,8 @@ SNK fighting on a touchscreen.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/GAROU%20MARK%20OF%20THE%20WOLVES%201.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/GAROU%20MARK%20OF%20THE%20WOLVES%201.0.ipa)
+
 **Bridge:** 0.0.1
 
 **Supported original:** v1.0 / iOS 7.0 · 65.53 MB  
@@ -321,6 +345,8 @@ SNK fighting on a touchscreen.
 Vice City on Android through the original iOS game.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Grand%20Theft%20Auto%20Vice%20City%201.3.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Grand%20Theft%20Auto%20Vice%20City%201.3.ipa)
 
 **Bridge:** 0.0.4
 
@@ -343,6 +369,8 @@ Touchscreen sword duels.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Infinity%20Blade%20II%209059.4.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Infinity%20Blade%20II%209059.4.ipa)
+
 **Bridge:** 0.0.1
 
 **Supported original:** 9059.4 / iOS 3.2 · 980.50 MB  
@@ -363,6 +391,8 @@ Touchscreen sword duels.
 Jacob Taylor in a very different kind of Mass Effect adventure, with tilt movement and original touchscreen interactions.
 
 **[Download original IPA](https://archive.org/download/Mass_Effect_Galaxy_1.1_ios_2.2.1/Mass_Effect_Galaxy_1.1_ios_2.2.1.ipa) · [View source page](https://archive.org/details/Mass_Effect_Galaxy_1.1_ios_2.2.1)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mass_Effect_Galaxy_1.1_ios_2.2.1.ipa)
 
 **Bridge:** 0.0.16
 
@@ -387,6 +417,8 @@ A touchscreen Mass Effect shooter.
 
 **[Download original IPA](https://archive.org/download/ios_3_ipa/ME_Infiltrator_v1.0.1_os30.ipa) · [View source page](https://archive.org/details/ios_3_ipa)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/ME_Infiltrator_v1.0.1_os30.ipa)
+
 **Bridge:** 0.0.6
 
 **Supported original:** 1.0.1 / iOS 3.0 · 647.99 MB  
@@ -408,6 +440,8 @@ A touch-shooting take on Metal Gear Solid, with aiming, cover, and a two-finger 
 
 **[Download original IPA](https://archive.org/download/1-metal-gean-solid-touch/Metal%20Gear%20Solid%20Touch%20%28US%29%20%28V1.0.0%29%20%28iOS2.0%29.ipa) · [View source page](https://archive.org/details/1-metal-gean-solid-touch)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Metal%20Gear%20Solid%20Touch%20%28US%29%20%28V1.0.0%29%20%28iOS2.0%29.ipa)
+
 **Bridge:** 0.0.4
 
 **Supported original:** v1.0.0 · US · 91.48 MB  
@@ -426,6 +460,8 @@ A touch-shooting take on Metal Gear Solid, with aiming, cover, and a two-finger 
 ## Mirror’s Edge
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Mirror%27s%20Edge%201.4.72.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mirror%27s%20Edge%201.4.72.ipa)
 
 **Bridge:** 0.0.3
 
@@ -449,6 +485,8 @@ Monster hunts built around touch controls.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/MONSTER%20HUNTER%20Dynamic%20Hunting%201.03.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/MONSTER%20HUNTER%20Dynamic%20Hunting%201.03.ipa)
+
 **Bridge:** 0.0.3
 
 **Supported original:** 1.03.00 / iOS 4.1 · 75.69 MB  
@@ -470,6 +508,8 @@ The original iPad HD edition of Gameloft’s sci-fi shooter.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/N.O.V.A.%20-%20Near%20Orbit%20Vanguard%20Alliance%20HD%201.0.7.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/N.O.V.A.%20-%20Near%20Orbit%20Vanguard%20Alliance%20HD%201.0.7.ipa)
+
 **Bridge:** 0.0.1
 
 **Supported original:** N.O.V.A. HD 1.0.7 (iPad / iOS 3.2) · 157.80 MB  
@@ -486,6 +526,8 @@ The original iPad HD edition of Gameloft’s sci-fi shooter.
 ## Phoenix Wright: Ace Attorney
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Phoenix%20Wright%20Ace%20Attorney%20iphone%201.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Phoenix%20Wright%20Ace%20Attorney%20iphone%201.0.ipa)
 
 **Bridge:** 0.0.2
 
@@ -504,6 +546,8 @@ The original iPhone release of the first Ace Attorney.
 ## Predators
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Predators%201.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Predators%201.0.ipa)
 
 **Bridge:** 0.0.3
 
@@ -527,6 +571,8 @@ An iPhone first-person shooter with alien encounters and its original on-screen 
 
 **[Download original IPA](https://archive.org/download/Prey_Invasion_1.0_ios_2.1/Prey_Invasion_1.0_ios_2.1.ipa) · [View source page](https://archive.org/details/Prey_Invasion_1.0_ios_2.1)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Prey_Invasion_1.0_ios_2.1.ipa)
+
 **Bridge:** 0.0.3
 
 **Supported original:** v1.0 · 10.63 MB  
@@ -545,6 +591,8 @@ An iPhone first-person shooter with alien encounters and its original on-screen 
 ## Rage HD
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Rage%20HD%201.21.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Rage%20HD%201.21.ipa)
 
 **Bridge:** 0.0.1
 
@@ -568,6 +616,8 @@ Touchscreen samurai combat.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Samurai2%201.0.1.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Samurai2%201.0.1.ipa)
+
 **Bridge:** 0.0.1
 
 **Supported original:** Samurai II 1.0.1 (iOS 3.2) · 80.50 MB  
@@ -589,6 +639,8 @@ Find the key, find the exit, and survive the maze. Touch movement and tilt aimin
 
 **[Download original IPA](https://archive.org/download/SilentHillTheEscape/SilentHillTheEscape.ipa) · [View source page](https://archive.org/details/SilentHillTheEscape)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/SilentHillTheEscape.ipa)
+
 **Bridge:** 0.0.7
 
 **Supported original:** v1.0.0 · 17.23 MB  
@@ -607,6 +659,8 @@ Find the key, find the exit, and survive the maze. Touch movement and tilt aimin
 ## Space Miner: Space Ore Bust
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Space%20Miner%20Space%20Ore%20Bust%201.2.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Space%20Miner%20Space%20Ore%20Bust%201.2.0.ipa)
 
 **Bridge:** 0.0.5
 
@@ -630,6 +684,8 @@ Spider-Man’s touchscreen action adventure.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Spider-Man%20Total%20Mayhem%201.0.0.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Spider-Man%20Total%20Mayhem%201.0.0.ipa)
+
 **Bridge:** 0.0.5
 
 **Supported original:** 1.0.0 / iOS 3.0 · 488.25 MB  
@@ -649,6 +705,8 @@ Spider-Man’s touchscreen action adventure.
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/STREET%20FIGHTER%20IV%201.00.06.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/STREET%20FIGHTER%20IV%201.00.06.ipa)
+
 **Bridge:** 0.0.3
 
 **Original edition:** 1.00.06
@@ -666,6 +724,8 @@ The original iPhone Street Fighter IV. Volt is a separate game.
 ## Tap Tap Revenge 2
 
 **[Download original IPA](https://archive.org/download/ios-ipa-collection/Tap%20Tap%20Revenge%202%202.1.1.ipa) · [View source page](https://archive.org/details/ios-ipa-collection)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Tap%20Tap%20Revenge%202%202.1.1.ipa)
 
 **Bridge:** 0.0.5
 
@@ -689,6 +749,8 @@ The original Zenonia adventure.
 
 **[Download original IPA](https://archive.org/download/ios_3_ipa/Zenonia_v1.7_os30.ipa) · [View source page](https://archive.org/details/ios_3_ipa)**
 
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Zenonia_v1.7_os30.ipa)
+
 **Bridge:** 0.0.2
 
 **Supported original:** 1.7 / iOS 3.0 · 12.76 MB  
@@ -711,6 +773,8 @@ The original Zenonia adventure.
 Gameloft's zombie action game with its original 3D environments, story, and touchscreen movement and combat.
 
 **[Download original IPA](https://archive.org/download/Zombie_Infection_1.0.0_ios_2.2.1/Zombie_Infection_1.0.0_ios_2.2.1.ipa) · [View source page](https://archive.org/details/Zombie_Infection_1.0.0_ios_2.2.1)**
+
+[Internet Archive mirror](https://archive.org/download/omni-public-pile/Zombie_Infection_1.0.0_ios_2.2.1.ipa)
 
 **Bridge:** 0.0.2
 
