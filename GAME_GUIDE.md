@@ -4,7 +4,7 @@
 
 Pick a game to find its supported original iPhone or iPad edition, filename, and playing notes.
 
-**[Get started](#get-started) · [Choose a game](#choose-a-game) · [Help](#help-and-troubleshooting) · [Credits and sources](#credits-and-sources)**
+**[Get started](#get-started) · [Choose a game](#choose-a-game) · [Help](#help-and-troubleshooting) · [Credits and sources](#credits-and-sources)** · [Browse more games](https://wakkatobakka.github.io/#games)
 
 ## Get started
 
@@ -14,6 +14,8 @@ Pick a game to find its supported original iPhone or iPad edition, filename, and
 4. **Tap the game's tile to play.** Import the original once; launch it from your collection afterward.
 
 The bridges are included; no separate bridge downloads or manual patching are needed. If you downloaded an original in split archive parts, extract those parts into one complete IPA before importing. The iOS version in an original filename identifies the old edition; it is not an Android requirement.
+
+You can also play these games in [Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases). Tap **Load Game** in Omni and select the same IPA listed here.
 
 [Controller presets and setup](https://github.com/Wakkatobakka/Apple-Bridge/releases/tag/v.0.0.9) · [Testing and rough edges](README.md#testing-and-rough-edges)
 
